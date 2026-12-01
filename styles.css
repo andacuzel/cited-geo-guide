@@ -6215,3 +6215,6 @@ a { text-underline-offset: 0.2em; }
   @keyframes vt-out { to { opacity: 0; } }
   @keyframes vt-in { from { opacity: 0; transform: translateY(10px); } }
 }
+
+/* footer: the owner's SaGen2 line sits beside the copyright */
+.sf-legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; }
